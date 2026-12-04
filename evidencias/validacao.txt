@@ -1,0 +1,16 @@
+PHISHING LAB — VALIDACAO HTTP LOCAL
+2026-12-04T22:44:18.771273+00:00
+Comando: python -m unittest discover -s tests -v
+Ambiente: Windows; Python 3.11.15; loopback; dados ficticios
+
+test_browser_assets_available (test_server.LaboratoryTests.test_browser_assets_available) ... ok
+test_browser_policy_blocks_submission_and_network_calls (test_server.LaboratoryTests.test_browser_policy_blocks_submission_and_network_calls) ... ok
+test_files_outside_site_not_served (test_server.LaboratoryTests.test_files_outside_site_not_served) ... ok
+test_page_identifies_training_without_login (test_server.LaboratoryTests.test_page_identifies_training_without_login) ... ok
+test_query_not_reflected (test_server.LaboratoryTests.test_query_not_reflected) ... ok
+test_submission_refused (test_server.LaboratoryTests.test_submission_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.552s
+
+OK

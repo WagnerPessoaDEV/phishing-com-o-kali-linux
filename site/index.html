@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Laboratório educativo de identificação e prevenção de phishing.">
+  <title>Phishing Lab — reconheça antes de clicar</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#inicio"><span class="brand-icon" aria-hidden="true">⌁</span> PHISHING<span>LAB</span></a><span class="tag">SIMULAÇÃO EDUCATIVA · LOCAL</span></header>
+  <main id="inicio">
+    <section class="hero">
+      <div><p class="eyebrow">CIBERSEGURANÇA / ENGENHARIA SOCIAL</p><h1>Reconheça.<br>Questione.<br><em>Proteja sua conta.</em></h1><p class="intro">Uma mensagem urgente nem sempre merece um clique. Explore os sinais de um golpe em um cenário totalmente fictício.</p><a class="primary" href="#cenario">Analisar o cenário <span aria-hidden="true">↘</span></a></div>
+      <aside class="brief"><span class="mini-label">SEU OBJETIVO</span><p class="big-number">04<span>sinais de alerta</span></p><div class="divider"></div><p>Leia a mensagem, investigue os indícios e escolha uma atitude segura.</p><p class="privacy">Sem login. Sem senhas.<br>As respostas ficam apenas nesta aba.</p></aside>
+    </section>
+    <section id="cenario" class="scenario-section" aria-labelledby="scenario-title">
+      <div class="section-heading"><div><p class="eyebrow">01 / OBSERVE</p><h2 id="scenario-title">A mensagem parece confiável?</h2></div><span class="small-tag">EMPRESA FICTÍCIA: REDE AURORA</span></div>
+      <div class="scenario-grid">
+        <article class="message"><div class="message-top"><span class="avatar" aria-hidden="true">A</span><div><strong>Central de Atendimento Aurora</strong><p>aviso@verificacao-aurora.invalid</p></div><span class="sample-label">EXEMPLO</span></div><div class="message-body"><p class="subject">Sua conta será suspensa em 10 minutos</p><p>Identificamos uma atividade incomum. Para evitar o bloqueio, informe sua senha e o código de verificação na página indicada.</p><div class="fake-link"><span>Endereço exibido no exemplo</span><code>https://validar-aurora.invalid/conta</code></div><p class="annotation">Este endereço é fictício e não é um link navegável. Nenhuma página de login será aberta.</p></div><footer class="message-footer">MATERIAL DE TREINAMENTO — NÃO É UMA MENSAGEM REAL</footer></article>
+        <div class="clues" aria-label="Sinais de alerta">
+          <details><summary><span>01</span> Pressão pelo tempo <b aria-hidden="true">+</b></summary><p>O prazo de 10 minutos cria urgência e reduz o tempo para conferir a origem. Interrompa a ação e verifique pelo canal oficial.</p></details>
+          <details><summary><span>02</span> Domínio inesperado <b aria-hidden="true">+</b></summary><p>O nome de exibição não prova a identidade do remetente. Compare o domínio com um endereço oficial conhecido. Aqui, .invalid indica apenas um exemplo reservado.</p></details>
+          <details><summary><span>03</span> Pedido de segredo <b aria-hidden="true">+</b></summary><p>Uma solicitação de senha ou código de verificação recebida em uma mensagem é um forte sinal de alerta. Não compartilhe esses segredos.</p></details>
+          <details><summary><span>04</span> Aparência de autoridade <b aria-hidden="true">+</b></summary><p>Um remetente chamado “Central de Atendimento” pode tentar transmitir confiança. Confirme a solicitação no aplicativo ou site que você já conhece.</p></details>
+        </div>
+      </div>
+    </section>
+    <section class="quiz" aria-labelledby="quiz-title"><div><p class="eyebrow">02 / DECIDA</p><h2 id="quiz-title">Qual seria sua próxima ação?</h2><p>Escolha uma alternativa. O exercício não envia informações ao servidor.</p></div><fieldset><legend class="sr-only">Próxima ação diante da mensagem</legend><label><input type="radio" name="action" value="reply"> Responder à mensagem para confirmar meus dados.</label><label><input type="radio" name="action" value="official"> Abrir o canal oficial por conta própria e reportar a mensagem.</label><label><input type="radio" name="action" value="padlock"> Confiar no endereço porque ele começa com HTTPS.</label></fieldset><div class="quiz-actions"><button id="check" class="primary" type="button">Conferir resposta <span aria-hidden="true">→</span></button><button id="reset" class="secondary" type="button">Recomeçar</button></div><div id="feedback" class="feedback" role="status" aria-live="polite" hidden></div></section>
+    <section class="defense" aria-labelledby="defense-title"><div><p class="eyebrow">03 / LEVE PARA O DIA A DIA</p><h2 id="defense-title">Três hábitos que ajudam.</h2></div><div class="defense-cards"><article><span>01 — VERIFIQUE</span><h3>Abra o canal oficial.</h3><p>Use o aplicativo conhecido ou digite o endereço correto. O cadeado indica uma conexão criptografada; ele não comprova que o site é legítimo.</p></article><article><span>02 — PROTEJA</span><h3>Fortaleça o acesso.</h3><p>Use senhas únicas, um gerenciador de senhas e autenticação multifator. Quando disponível, prefira um método resistente a phishing.</p></article><article><span>03 — REPORTE</span><h3>Avise pelo caminho certo.</h3><p>Use a função de denúncia da plataforma ou o canal de segurança da organização. Se expôs uma senha, altere-a pelo serviço oficial e revise as sessões.</p></article></div></section>
+  </main>
+  <footer class="page-footer"><p>Phishing Lab · Projeto de estudo de Wagner Pessoa</p><p>Marca fictícia · Sem captura de credenciais · Sem serviços externos</p></footer>
+</body>
+</html>
